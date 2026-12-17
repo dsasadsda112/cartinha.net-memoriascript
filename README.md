@@ -1,6 +1,6 @@
 # cartinha.net-memoriascript
 
-Script que joga o jogo da memória do [cartinha.net/memoria](https://cartinha.net/memoria) sozinho: ele vira as cartas, lembra de cada uma e encontra os pares iguais.
+Um ajudante para o jogo da memória do [cartinha.net/memoria](https://cartinha.net/memoria). Conforme você vira as cartas, o script lembra de cada uma e coloca uma **borda verde** nas cartas iguais que já apareceram, para você saber onde estão os pares.
 
 ## Como usar
 
@@ -12,11 +12,21 @@ Script que joga o jogo da memória do [cartinha.net/memoria](https://cartinha.ne
 import('https://cdn.jsdelivr.net/gh/dsasadsda112/cartinha.net-memoriascript@main/memoria.js')
 ```
 
-Para parar antes do fim, digite `pararScript()` no console.
+Agora é só jogar normalmente: quem escolhe as cartas é você, o script só marca.
+
+Para desligar, digite `pararScript()` no console.
+
+## Nota de atualização
+
+**Como funcionava antes:** o script jogava sozinho. Ele clicava nas cartas, memorizava cada uma e fechava os pares até revelar todas.
+
+**Como funciona agora:** o script não clica mais em nada. Quem joga é você. Ele só observa as cartas que você vira e coloca uma borda verde nas cartas iguais que já apareceram, mesmo quando voltam a ficar de costas.
+
+Também mudou a proteção do código: agora o arquivo vai cifrado (AES-256), em vez de só embaralhado.
 
 ## Importante
 
-Este script **não descobre cartas que ainda não foram reveladas**, e não existe nenhum bypass ou truque para isso. Ele só serve para encontrar os pares entre as cartas que já foram viradas, usando apenas o que o próprio jogo mostra.
+Este script **não descobre cartas que ainda não foram reveladas**, e não existe nenhum bypass ou truque para isso. Ele só serve para achar as cartas iguais entre as que já foram viradas, usando apenas o que o próprio jogo mostra.
 
 ## Aviso
 
