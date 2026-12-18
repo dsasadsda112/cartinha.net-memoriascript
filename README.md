@@ -15,16 +15,11 @@ import('https://cdn.jsdelivr.net/gh/dsasadsda112/cartinha.net-memoriascript@main
 Agora é só jogar normalmente: quem escolhe as cartas é você, o script só marca.
 
 Para desligar, digite `pararScript()` no console.
+**Como funciona agora:** o script não clica mais em nada. Quem joga é você. Ele só observa as cartas que você vira e coloca uma borda colorida nas cartas iguais que já apareceram, mesmo quando voltam a ficar de costas.
 
 ## Nota de atualização
 
-**Como funcionava antes:** o script jogava sozinho. Ele clicava nas cartas, memorizava cada uma e fechava os pares até revelar todas.
-
-**Como funciona agora:** o script não clica mais em nada. Quem joga é você. Ele só observa as cartas que você vira e coloca uma borda colorida nas cartas iguais que já apareceram, mesmo quando voltam a ficar de costas.
-
-Também mudou a proteção do código: agora o arquivo vai cifrado (AES-256), em vez de só embaralhado.
-
-**Última atualização:** a borda ficou mais grossa e cada par de cartas iguais ganhou uma cor própria (antes todas eram verdes).
+**Última atualização:** a borda ficou mais grossa e cada par de cartas iguais ganhou uma cor própria (antes todas eram verdes). Além disso, o script agora só funciona na página https://cartinha.net/memoria: se você for para outra página (leilão, coleção etc.), ele se desliga na hora e remove as bordas.
 
 ## Importante
 
